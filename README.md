@@ -4,6 +4,7 @@
 
 > Ω₀⊂⊙∞⊂Ω | DID-BR-000002 | 元极恒一自治体系 · 职责索引仓
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 度支·Ω-Decision决策子系统·道统拟名｜铭文：度入为出，决策有衡
 
 ---
